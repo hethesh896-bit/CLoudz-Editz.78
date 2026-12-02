@@ -4,8 +4,8 @@
 // 2. Paste the share links (or File IDs) inside the quotes below and save!
 // =========================================================================
 
-const AI_VIDEO_1_LINK = ""; // Naga — Dindigul (நாகா - திண்டுக்கல்)
-const AI_VIDEO_2_LINK = ""; // The Real Aura Farming (தி ரியல் ஆரா பார்மிங்)
+const AI_VIDEO_1_LINK = "https://drive.google.com/file/d/1DsCa7G0umCqJuhS-FJaVdozHW2cV7aH8/view?usp=sharing"; // Naga — Dindigul (நாகா - திண்டுக்கல்)
+const AI_VIDEO_2_LINK = "https://drive.google.com/file/d/16WEJouXZzYq2nWbalJckiO0JNmL4bJuk/view?usp=sharing"; // The Real Aura Farming (தி ரியல் ஆரா பார்மிங்)
 
 (function () {
   function toEmbedUrl(raw) {
