@@ -1147,14 +1147,28 @@ footer {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: #0f172a;
+  background: radial-gradient(circle at 30% 25%, #1e1b4b, #0f172a 75%);
+  overflow: hidden;
 }
 
-.ai-video-frame video {
+.ai-video-frame iframe,
+.single-ai-video-box iframe {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  display: block;
+  border: 0;
+}
+
+.ai-video-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
 }
 
 .ai-video-body {
@@ -1193,15 +1207,10 @@ footer {
 }
 
 .single-ai-video-box {
+  position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
   border-radius: 16px;
   overflow: hidden;
-  background: #0f172a;
-}
-
-.single-ai-video-box video {
-  width: 100%;
-  height: 100%;
-  display: block;
+  background: radial-gradient(circle at 30% 25%, #1e1b4b, #0f172a 75%);
 }
